@@ -1,0 +1,11 @@
+node_modules/
+.env
+.env.*
+!.env.example
+*.db
+uploads/
+
+# material local, não vai para o GitHub/Vercel
+preview/
+legacy/
+python3.cmd

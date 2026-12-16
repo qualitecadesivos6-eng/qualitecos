@@ -1,0 +1,6 @@
+legacy/
+tests/
+scripts/
+supabase/
+*.md
+preview/
